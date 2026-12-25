@@ -14,7 +14,7 @@ AI agents, retrieval augmented generation, and software products
 
 I build AI applications that connect language models with tools, documents, and backend services. My full stack background helps me take a workflow from the first prototype through the interface, APIs, and deployment.
 
-I’m interested in Applied AI Engineer, AI Engineer, and Forward Deployed AI Engineer roles.
+
 
 ## Areas of focus
 
