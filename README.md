@@ -35,8 +35,13 @@ I’m interested in Applied AI Engineer, AI Engineer, and Forward Deployed AI En
 
 ## Certifications and learning
 
-- **IBM RAG and Agentic AI** — 10 course series in progress, covering RAG, vector databases, multimodal applications, AI agents, LangChain, LangGraph, and MCP.
+- **IBM RAG and Agentic AI** — 10 course series covering RAG, vector databases, multimodal applications, AI agents, LangChain, LangGraph, and MCP.
 - **DeepLearning.AI** — Retrieval Augmented Generation (RAG) certification.
+
+## Education
+
+**Bachelor of Computer Science**  
+Dalhousie University
 
 ## Product experience
 
