@@ -1,15 +1,47 @@
+<div align="center">
+
 # Sami Kasasbeh
 
-I'm a full-stack engineer and founder based in Halifax, Canada. I build software from the first rough workflow to a product people can use, with particular care for data quality, recoverability, and clear interfaces.
+**Applied AI Engineer · Full Stack Engineer · Founder**
 
-My day-to-day stack includes TypeScript, React/Next.js, Node.js, Python/FastAPI, PostgreSQL, and AWS. I've been building software projects since 2020 and earned a Bachelor of Computer Science from Dalhousie University.
-
-## What I've built
-
-- **ORRA Brain** — A workflow product with approval gates, role-based access, durable task state, retries, and execution traces. I built across the interface, APIs, and deployment so users can start, monitor, and recover long-running work.
-- **NovaEstate** — I bootstrapped a healthcare booking MVP for physician and nurse scheduling, from the user flows and authentication to the APIs and deployment. The company secured BDC and Futurpreneur funding and won customer contracts.
-- **AUGUR** — An analyst-facing financial research product with search, dashboards, and evidence-linked data over 191,615 SEC filings from 527 companies. I worked on entity validation and source provenance to make results easier to trust.
-
-Most of this product work lives in private repositories. I'm happy to discuss the architecture, my contributions, and what I'd improve next.
+AI agents, retrieval augmented generation, and software products
 
 [LinkedIn](https://www.linkedin.com/in/sami-kasasbeh-73b3b9193/) · [Email](mailto:sami.kasasbehdev@gmail.com)
+
+</div>
+
+## About me
+
+I build AI applications that connect language models with tools, documents, and backend services. My full stack background helps me take a workflow from the first prototype through the interface, APIs, and deployment.
+
+I’m interested in Applied AI Engineer, AI Engineer, and Forward Deployed AI Engineer roles.
+
+## Areas of focus
+
+| Area | Work |
+| --- | --- |
+| AI agents | Tool calling, agent workflows, structured outputs, and execution traces |
+| RAG | Document ingestion, chunking, embeddings, retrieval, and grounded answers |
+| LLM applications | Prompt design, model integration, and output handling |
+| Product engineering | Web interfaces, APIs, data pipelines, and deployment |
+
+## Engineering stack
+
+| Layer | Technologies |
+| --- | --- |
+| AI and backend | Python, LangChain, FastAPI |
+| Frontend | TypeScript, React, Next.js |
+| Data and infrastructure | PostgreSQL, AWS |
+
+## Certifications
+
+- **IBM** — Agentic AI
+- **DeepLearning.AI** — Retrieval Augmented Generation (RAG)
+
+## Product experience
+
+- Built workflow software with approvals, role based access, durable task state, retries, and execution traces.
+- Built a healthcare booking MVP covering scheduling, authentication, APIs, and deployment.
+- Worked on entity validation and source provenance for financial research software covering 191,615 SEC filings from 527 companies.
+
+Explore my [repositories](https://github.com/samikasasbeh?tab=repositories) for code and implementation details.
