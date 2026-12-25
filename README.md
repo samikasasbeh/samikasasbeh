@@ -35,7 +35,7 @@ I’m interested in Applied AI Engineer, AI Engineer, and Forward Deployed AI En
 
 ## Certifications
 
-- **IBM** — Agentic AI
+- **IBM RAG and Agentic AI**
 - **DeepLearning.AI** — Retrieval Augmented Generation (RAG)
 
 ## Product experience
