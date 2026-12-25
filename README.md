@@ -33,10 +33,10 @@ I’m interested in Applied AI Engineer, AI Engineer, and Forward Deployed AI En
 | Frontend | TypeScript, React, Next.js |
 | Data and infrastructure | PostgreSQL, AWS |
 
-## Certifications
+## Certifications and learning
 
-- **IBM RAG and Agentic AI**
-- **DeepLearning.AI** — Retrieval Augmented Generation (RAG)
+- **IBM RAG and Agentic AI** — 10 course series in progress, covering RAG, vector databases, multimodal applications, AI agents, LangChain, LangGraph, and MCP.
+- **DeepLearning.AI** — Retrieval Augmented Generation (RAG) certification.
 
 ## Product experience
 
